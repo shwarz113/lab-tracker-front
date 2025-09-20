@@ -1,0 +1,19 @@
+.header{background:#fff;border-bottom:1px solid #e5e7eb}
+.headerInner{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{font-weight:800;font-size:20px}
+.nav{display:flex;gap:8px}
+.navLink{padding:8px 12px;border-radius:8px;font-size:14px;color:#334155}
+.navLinkActive{background:#e2e8f0}
+.main{padding:24px 0}
+.grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:16px}
+@media(min-width:768px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:16px}
+.h1{font-size:22px;font-weight:700;margin:0 0 12px}
+.small{font-size:12px;color:#64748b}
+.big{font-size:20px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;padding:8px 14px;font-weight:600;border:1px solid #cbd5e1;background:#fff;cursor:pointer}
+.btnPrimary{background:#0369a1;color:#fff;border-color:#0369a1}
+.center{display:flex;align-items:center;justify-content:center}
+.dashed{border:2px dashed #cbd5e1}
+.tableWrap{overflow:auto}
+.kbd{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}
